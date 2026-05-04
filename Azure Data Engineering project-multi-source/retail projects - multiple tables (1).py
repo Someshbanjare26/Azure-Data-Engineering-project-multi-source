@@ -18,7 +18,7 @@ df_transactions = spark.read.parquet('/mnt/retail_project/bronze/transaction/')
 df_products = spark.read.parquet('/mnt/retail_project/bronze/product/')
 df_stores = spark.read.parquet('/mnt/retail_project/bronze/store/')
 
-df_customers = spark.read.parquet('/mnt/retail_project/bronze/customer/Azure-Data-Engineering-project-multi-source/refs/heads/main/')
+df_customers = spark.read.parquet('/mnt/retail_project/bronze/customer/Someshbanjare26/Azure-Data-Engineering-project-multi-source/refs/heads/main/')
 display(df_customers)
 
 
